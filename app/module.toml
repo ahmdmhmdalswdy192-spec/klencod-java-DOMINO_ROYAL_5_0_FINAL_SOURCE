@@ -1,0 +1,23 @@
+version = 5
+
+[module]
+type = "android-app"
+name = "DOMINO ROYAL"
+languageLevel = "JAVA_17"
+output = "build/classes"
+
+[sourceSets.main]
+scope = "IMPLEMENTATION"
+assets = ["src/main/assets"]
+java = ["src/main/java"]
+res = ["src/main/res"]
+
+[android]
+namespace = "com.minhaj.app"
+compileSdk = 34
+minSdk = 24
+targetSdk = 34
+manifest = "src/main/AndroidManifest.xml"
+versionCode = 5
+versionName = "5.0"
+isApplication = true
